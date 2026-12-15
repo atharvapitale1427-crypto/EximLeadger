@@ -1,0 +1,7 @@
+{
+  "name": "exportdesk-simple",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple local export operations manager with a persistent Node.js backend",
+  "scripts": { "start": "node server.js" }
+}

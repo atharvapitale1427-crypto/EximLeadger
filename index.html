@@ -1,0 +1,23 @@
+<!-- EximLedger single-page workspace shell; app.js supplies navigation and business workflows. -->
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EximLedger | Export Operations</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="app"><aside class="sidebar" id="sidebar"><div class="brand"><div class="brand-icon">EL</div><div><b>EximLedger</b><small>EXPORT OPERATIONS</small></div></div><div class="nav-label">EXPORT MANAGEMENT WORKFLOW</div><nav id="nav">
+<button class="nav-link active" data-page="dashboard">▦ <span>Dashboard</span></button>
+<button class="nav-link" data-page="enquiries">◎ <span>Buyer Enquiries</span></button>
+<button class="nav-link" data-page="orders">▤ <span>Export Orders</span></button>
+<button class="nav-link" data-page="imports">⇣ <span>Import Management</span></button>
+<button class="nav-link" data-page="shipments">⌁ <span>Shipment Tracking</span></button>
+<button class="nav-link" data-page="suppliers">⇄ <span>Suppliers & Procurement</span></button>
+<button class="nav-link" data-page="payments">₹ <span>Payment Protection & Follow-up</span></button>
+<button class="nav-link" data-page="packingLists">▧ <span>Packing Lists</span></button>
+<button class="nav-link" data-page="costing">⌁ <span>Profit & Costing</span></button>
+<button class="nav-link" data-page="quotations">▧ <span>Quotations</span></button>
+<button class="nav-link" data-page="proformaInvoices">▤ <span>Proforma Invoices</span></button>
+<button class="nav-link" data-page="bankLC">▥ <span>Bank & LC</span></button>
+<button class="nav-link" data-page="commercialInvoices">▤ <span>Commercial Invoices</span></button>
+<button class="nav-link" data-page="docCheck">✓ <span>Document Checker</span></button>
+<button class="nav-link" data-page="risk">⚑ <span>Risk & Alerts</span></button>
+<button class="nav-link" data-page="compliance">▦ <span>Compliance Calendar</span></button>
+<button class="nav-link" data-page="settings">⚙ <span>Settings</span></button></nav><div class="sidebar-foot"><span class="dot"></span><div><b>Local workspace</b><small>Data saved on this computer</small></div></div></aside>
+<main class="main"><header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div><div class="breadcrumb">WORKSPACE / <span id="crumb">DASHBOARD</span></div><h1 id="pageTitle">Dashboard</h1></div><div class="top-right"><span id="today"></span><span id="accountName" class="account-name"></span><button id="logoutButton" class="btn secondary small" type="button">Log out</button><span class="avatar">EL</span></div></header><section id="content" class="content"><div class="loading">Loading your workspace…</div></section><footer>EximLedger <span>•</span> Export operations workspace <span class="foot-note">Keep buyer documents private and backed up.</span></footer></main></div><div id="modalRoot"></div><div id="toastRoot" class="toast-root"></div><div id="authRoot"></div><!-- Frontend behavior and API integration are kept in the separate, commented app.js file. -->
+<script src="app.js"></script></body></html>
